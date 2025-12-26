@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<title>Halal Nikah</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+.header {
+    background: #ff6b7a;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+}
+
+.login-btn {
+    background: #fff;
+    color: #ff6b7a;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hero {
+    background: #ff6b7a;
+    padding: 60px 30px;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons a {
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #fff;
+    color: #ff6b7a;
+}
+
+.btn-secondary {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+    overflow: hidden;
+
+    /* TOP CURVE */
+    border-top-left-radius: 220px;
+    border-top-right-radius: 220px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .hero-image {
+        max-width: 90%;
+        border-top-left-radius: 160px;
+        border-top-right-radius: 160px;
+    }
+}
+
+/* Search Box */
+.search-box {
+    background: #fff;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.search-box select,
+.search-box button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.search-box button {
+    background: #ff6b7a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr;
+    }
+
+    .nav ul {
+        display: none;
+    }
+}
+
+.why-choose {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.why-choose h2 {
+    font-size: 32px;
+    color: #ff5a6e;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.why-box {
+    text-align: center;
+}
+
+.icon-circle {
+    width: 90px;
+    height: 90px;
+    background: #ffd6db;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+}
+
+.icon-circle::after {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: rgba(255, 90, 110, 0.2);
+    z-index: -1;
+}
+
+.icon-circle i {
+    font-size: 36px;
+    color: #ff5a6e;
+}
+
+.why-box p {
+    margin-top: 15px;
+    color: #ff5a6e;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-choose h2 {
+        font-size: 26px;
+    }
+}
+
+.about-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.sub-title {
+    color: #ff5a6e;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.desc {
+    max-width: 700px;
+    margin: auto;
+    color: #888;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Stats */
+.stats-wrapper {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-box {
+    border: 2px solid #ffd1d8;
+    border-radius: 16px;
+    padding: 40px 20px;
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    box-shadow: 0 15px 40px rgba(255, 90, 110, 0.2);
+}
+
+.icon-circle {
+    width: 90px;
+    height: 90px;
+    background: #ffd6db;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.icon-circle i {
+    font-size: 36px;
+    color: #ff5a6e;
+}
+
+.stat-box h3 {
+    font-size: 28px;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.stat-box span {
+    color: #888;
+    font-size: 15px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .stats-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section h2 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .stats-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section h2 {
+        font-size: 26px;
+    }
+
+    .desc {
+        font-size: 14px;
+    }
+}
+
+
+.app-download {
+    background: #fff1f1;
+    padding: 70px 20px;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.app-left img {
+    width: 260px;
+}
+
+.app-content {
+    text-align: center;
+    flex: 1;
+}
+
+.app-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.store-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.store-buttons img {
+    height: 50px;
+    cursor: pointer;
+}
+
+.app-right img {
+    width: 260px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .app-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .app-left img,
+    .app-right img {
+        width: 220px;
+    }
+
+    .app-content h2 {
+        font-size: 26px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .app-content h2 {
+        font-size: 22px;
+    }
+
+    .store-buttons img {
+        height: 45px;
+    }
+}
+
+
+/* FAQ Section */
+.faq-section {
+    padding: 80px 20px;
+}
+
+.faq-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* Left */
+.faq-left h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.faq-left p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.faq-btn {
+    background: #ff5a6e;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Right */
+.faq-right {
+    border: 2px solid #ffd2d8;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ffe4e8;
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.faq-question i {
+    color: #ff5a6e;
+    transition: 0.3s;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    transition: 0.4s ease;
+}
+
+/* Active */
+.faq-item.active .faq-answer {
+    max-height: 150px;
+    margin-top: 10px;
+}
+
+.faq-item.active i {
+    transform: rotate(90deg);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .faq-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+
+
+
+
+
+
+.quote {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #666;
+}
+
+.date {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.heart {
+    color: #ff5a6e;
+    font-size: 22px;
+}
+
+/* SUPPORT */
+.support-strip {
+    background: #ff5a6e;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.support-box i {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+.footer {
+    background: #ff5a6e;
+    color: #fff;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.footer h4 {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.socials i {
+    margin-right: 10px;
+}
+
+.store-img {
+    width: 120px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .story-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .support-strip,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.success-section {
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #ff5a6e;
+    margin-bottom: 40px;
+}
+
+/* Slider */
+.slider {
+    overflow: hidden;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+/* Card */
+.story-card {
+    min-width: 100%;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+}
+
+.story-card img {
+    width: 260px;
+    border-radius: 12px;
+}
+
+.story-content {
+    padding: 0 25px;
+}
+
+.story-content h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.story-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.story-content span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.heart {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    font-size: 30px;
+    color: #ff5a6e;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .story-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .story-card img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .heart {
+        position: static;
+        margin-top: 15px;
+    }
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="nav">
+        <h3>Halal Nikah</h3>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="login-btn">Login</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1 style="color:white;">Find Your Perfect Life Partner</h1>
+            <p style="color:white;">Kerala’s #1 Muslim Matrimony Website</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Register Free</a>
+                <a href="#" class="btn-secondary">Login</a>
+            </div>
+        </div>
+
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac" alt="Couple">
+        </div>
+    </div>
+
+    <div class="search-box">
+        <select><option>Looking for</option></select>
+        <select><option>Age</option></select>
+        <select><option>Location</option></select>
+        <select><option>Profession</option></select>
+        <button>Let's Find</button>
+    </div>
+</section>
+
+<section class="why-choose">
+    <h2>Why Choose Us</h2>
+
+    <div class="why-grid">
+        <div class="why-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <p>Trusted by<br>Millions of Users</p>
+        </div>
+
+        <div class="why-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <p>Best Data Security<br>and Privacy</p>
+        </div>
+
+        <div class="why-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+            <p>Live Assistance</p>
+        </div>
+
+        <div class="why-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-user-check"></i>
+            </div>
+            <p>100% Verified<br>Profiles</p>
+        </div>
+    </div>
+</section>
+<section class="about-section">
+    <h5 class="sub-title">About Us</h5>
+    <h2>Kerala’s #1 Muslim Matrimony Website</h2>
+    <p class="desc">
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+    </p>
+
+    <div class="stats-wrapper">
+        <div class="stat-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-users"></i>
+            </div>
+            <h3>1,881,550</h3>
+            <span>Members</span>
+        </div>
+
+        <div class="stat-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-ring"></i>
+            </div>
+            <h3>39,452</h3>
+            <span>Nikah</span>
+        </div>
+
+        <div class="stat-box">
+            <div class="icon-circle">
+                <i class="fa-solid fa-city"></i>
+            </div>
+            <h3>3,500+</h3>
+            <span>Cities</span>
+        </div>
+    </div>
+</section>
+
+
+<section class="app-download">
+    <div class="app-container">
+
+        <!-- Left Image -->
+        <div class="app-left">
+            <img src="assets/home/h.webp" alt="Girl pointing">
+        </div>
+
+        <!-- Content -->
+        <div class="app-content">
+            <h2>Download the Kerala’s #1 app<br>for Muslim Matrimony</h2>
+
+            <div class="store-buttons">
+                <img src="assets/home/app-store.png" alt="App Store">
+                <img src="assets/home/play-store.png" alt="Google Play">
+            </div>
+        </div>
+
+        <!-- Right Phones -->
+        <div class="app-right">
+            <img src="assets/home/mockup-1.jpg" alt="App Preview">
+        </div>
+
+    </div>
+</section>
+
+
+
+<section class="faq-section">
+    <div class="faq-container">
+
+        <!-- Left -->
+        <div class="faq-left">
+            <h2>Frequently Asked<br>Questions</h2>
+            <p>Lorem Ipsum has been the industry's standard when an unknown printer took a galley.</p>
+            <button class="faq-btn">Learn more</button>
+        </div>
+
+        <!-- Right -->
+        <div class="faq-right">
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How can I register my profile?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+                <div class="faq-answer">
+                    You can register by clicking the sign up button and completing your profile details.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What should I include in my profile?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+                <div class="faq-answer">
+                    Add accurate personal details, photos, and preferences to get better matches.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is my data secure?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+                <div class="faq-answer">
+                    Yes, we use advanced security systems to protect your data.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Can I edit my profile later?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+                <div class="faq-answer">
+                    Yes, you can update your profile anytime from your dashboard.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="success-section">
+    <h2 class="section-title">Success Stories</h2>
+
+    <div class="slider">
+        <div class="slider-track">
+
+            <!-- Slide 1 -->
+            <div class="story-card">
+                <img src="assets/home/wedding.jpg" alt="">
+                <div class="story-content">
+                    <h3>“Grateful to Nest Matrimony for bringing us together.”</h3>
+                    <p>
+                        Lorem Ipsum has been the industry's standard dummy text ever since
+                        an unknown printer took a galley of type and scrambled it.
+                    </p>
+                    <span>Marriage Date: 04/02/23</span>
+                </div>
+                <div class="heart">❤</div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="story-card">
+                <img src="assets/home/wedding.jpg" alt="">
+                <div class="story-content">
+                    <h3>“A perfect match made possible.”</h3>
+                    <p>
+                        Thank you Nest Matrimony for helping us find our soulmate.
+                    </p>
+                    <span>Marriage Date: 12/01/23</span>
+                </div>
+                <div class="heart">❤</div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="story-card">
+                <img src="assets/home/wedding.jpg" alt="">
+                <div class="story-content">
+                    <h3>“Best decision of our life.”</h3>
+                    <p>
+                        Amazing platform with genuine profiles and great support.
+                    </p>
+                    <span>Marriage Date: 18/03/23</span>
+                </div>
+                <div class="heart">❤</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<script>
+document.querySelectorAll(".faq-item").forEach(item => {
+    item.addEventListener("click", () => {
+        document.querySelectorAll(".faq-item").forEach(i => {
+            if (i !== item) i.classList.remove("active");
+        });
+        item.classList.toggle("active");
+    });
+});
+</script>
+
+
+<script>
+    const track = document.querySelector(".slider-track");
+const slides = document.querySelectorAll(".story-card");
+let index = 0;
+
+function slideNext() {
+    index++;
+    if (index >= slides.length) {
+        index = 0;
+    }
+    track.style.transform = `translateX(-${index * 100}%)`;
+}
+
+setInterval(slideNext, 4000); // Auto slide every 4 sec
+
+</script>
+
+
+<!-- SUCCESS STORIES -->
+
+
+<!-- SUPPORT STRIP -->
+<div class="support-strip">
+    <div class="support-box">
+        <i class="fa-solid fa-headset"></i>
+        <span>Support request</span>
+    </div>
+    <div class="support-box">
+        <i class="fa-solid fa-comment"></i>
+        <span>Chat for Assistance</span>
+    </div>
+    <div class="support-box">
+        <i class="fa-solid fa-phone"></i>
+        <span>Helpline 24/7<br>+91 98765 43210</span>
+    </div>
+    <div class="support-box">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>Head Office<br>Kochi, Kerala</span>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h3>Halal Nikah</h3>
+            <p>
+                There are many variations of passages available, but the majority
+                have suffered alteration in some form.
+            </p>
+            <div class="socials">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-x-twitter"></i>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Company</h4>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Help & Support</h4>
+            <a href="#">Contact us</a>
+            <a href="#">Success Stories</a>
+            <a href="#">Report problem</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@halalnikah.com</p>
+            <img src="assets/home/app-store.png" class="store-img">
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+</body>
+</html>
